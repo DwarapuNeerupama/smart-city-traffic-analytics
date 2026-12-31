@@ -34,7 +34,8 @@ A traffic team can't fix everything at once. They need to know which hours and d
 - **Congested hours get more reports.** They had 0.122 complaints per hour compared to 0.079 in normal hours, and 0.023 collisions per hour compared to 0.017.
 - **311 complaints don't follow congestion.** Complaints peak around 9 to 10 am, but congestion peaks at 4 to 6 pm. I think this is because complaint timing follows when people report and when police are out, not when traffic is worst.
 
-![311 complaints by hour of day, by theme](Images/complaints_by_theme.png)
+<img width="796" height="440" alt="311 complaints by hour of day, by theme" src="https://github.com/user-attachments/assets/ce688d52-5c28-4f89-ab45-ed56a9dff00b" />
+
 
 **Can this help pick a better route?**
 
