@@ -6,7 +6,7 @@
 
 A traffic team can't fix everything at once. They need to know which hours and days to focus on, whether the complaints people file match the real congestion, and whether a simple rule can tell drivers which crossing to take. I built this project in Databricks to answer those three things with NYC Open Data.
 
-<img width="1653" height="777" alt="Screenshot 2026-12-30 201939" src="https://github.com/user-attachments/assets/d0b77d11-a00e-4dcf-80a3-f492762c2c2f" />
+<img width="1653" height="777" alt="Dashboard Overview" src="https://github.com/user-attachments/assets/85c84a82-94d9-4eec-a3c4-83692ae7a2fe" />
 
 
 ## What I found
@@ -16,13 +16,13 @@ A traffic team can't fix everything at once. They need to know which hours and d
 - **Congestion peaks at 5 pm.** 50.8% of 5 pm hours were congested, and 49% at 4 pm. Early morning (around 5 am) is the quietest.
 - **Thursday is the worst day** (26.3% of hours congested) and **Sunday is the best** (14.4%).
 
-<img width="796" height="440" alt="Share of hours congested, by hour of day" src="https://github.com/user-attachments/assets/85c1eb4d-14cb-480c-b4c7-98164ef69f2f" />
+<img width="796" height="440" alt="Share of hours congested, by hour of day" src="https://github.com/user-attachments/assets/e250f4b2-e28e-4ff2-bb18-2dc13bda089b" />
 
 
-<img width="796" height="440" alt="Share of hours congested, by day of week" src="https://github.com/user-attachments/assets/ea98a136-ba68-41dc-a215-68aabe187ac6" />
+<img width="796" height="440" alt="Share of hours congested, by day of week" src="https://github.com/user-attachments/assets/8c866252-d3a4-40b1-b0c7-8ab8a45f4dac" />
 
 
-<img width="796" height="440" alt="When is congestion worst_ (% of hours congested)" src="https://github.com/user-attachments/assets/d681b186-7846-4460-a1c4-ab527757f8bf" />
+<img width="796" height="440" alt="When is congestion worst_ (% of hours congested)" src="https://github.com/user-attachments/assets/7635895b-78b9-45b4-a969-5cb6a230d87b" />
 
 
 **Where does it get bad?**
@@ -34,14 +34,13 @@ A traffic team can't fix everything at once. They need to know which hours and d
 - **Congested hours get more reports.** They had 0.122 complaints per hour compared to 0.079 in normal hours, and 0.023 collisions per hour compared to 0.017.
 - **311 complaints don't follow congestion.** Complaints peak around 9 to 10 am, but congestion peaks at 4 to 6 pm. I think this is because complaint timing follows when people report and when police are out, not when traffic is worst.
 
-<img width="796" height="440" alt="311 complaints by hour of day, by theme" src="https://github.com/user-attachments/assets/adac20ff-0fcd-4be3-8035-68b8da166f14" />
-
+![311 complaints by hour of day, by theme](Images/complaints_by_theme.png)
 
 **Can this help pick a better route?**
 
 - **A simple crossing recommender beat the "always take one tunnel" habit.** When I tested it on October (data it hadn't seen), it was better than always using the Lincoln Tunnel in 10 of 24 hours, worse in 0, and the same in 14. The average gain in score was +4.4.
 
-<img width="796" height="440" alt="Crossing score by hour of day (higher = better)" src="https://github.com/user-attachments/assets/6177591b-e204-41e9-bf72-a824ee7ddfa8" />
+<img width="796" height="440" alt="Crossing score by hour of day (higher = better)" src="https://github.com/user-attachments/assets/135aef20-bf04-4931-8b40-f4b5b5453c52" />
 
 
 ## The data
@@ -103,7 +102,7 @@ smart-city-traffic-analytics/
 │   ├── 02_Stream_Mining.ipynb
 │   ├── 03_NLP_on_311_Complaints.ipynb
 │   └── 04_Route_Recommender_v2.ipynb
-└── images/
+└── Images/
     ├── dashboard_overview.png
     ├── congestion_by_hour.png
     ├── congestion_by_day.png
